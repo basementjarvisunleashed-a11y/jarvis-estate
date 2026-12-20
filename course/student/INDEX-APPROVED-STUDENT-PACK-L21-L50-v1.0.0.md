@@ -9,8 +9,8 @@ Licence: MIT for code, CC-BY-4.0 for course text. Footer: @basementjarvisu · ba
 
 **Status: APPROVED v1.0.0 — Approved by HgX, 2026-11-04 — LOCKED FOR 1.0.** Labs L21–L50 locked for 1.0, effective 2026-11-04 (Addendum 2). Blank-results rule throughout. Paths are relative to course/.
 
-- [student/OPERATOR-PRIME-STUDENT-LAB-REPORTS-L21-L50-APPROVED-v1.0.0.md](student/OPERATOR-PRIME-STUDENT-LAB-REPORTS-L21-L50-APPROVED-v1.0.0.md)
-- [student/OPERATOR-PRIME-STUDENT-WORKSHEETS-L21-L50-APPROVED-v1.0.0.md](student/OPERATOR-PRIME-STUDENT-WORKSHEETS-L21-L50-APPROVED-v1.0.0.md)
+- [student/OPERATOR-PRIME-STUDENT-LAB-REPORTS-L21-L50-APPROVED-v1.0.0.md](OPERATOR-PRIME-STUDENT-LAB-REPORTS-L21-L50-APPROVED-v1.0.0.md)
+- [student/OPERATOR-PRIME-STUDENT-WORKSHEETS-L21-L50-APPROVED-v1.0.0.md](OPERATOR-PRIME-STUDENT-WORKSHEETS-L21-L50-APPROVED-v1.0.0.md)
 
 ---
 *OPERATOR PRIME, by HGX Engineering, HGX Academy, and Jarvis (J.A.R.V.I.S.). @basementjarvisu · basementjarvisunleashed@gmail.com*

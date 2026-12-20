@@ -240,7 +240,7 @@ is finished.
 
 The voice loop is deliberately not auto-started. There is no service for it.
 
-Two optional systemd user units ship in [`units/`](units/):
+Two optional systemd user units ship in `units/` (not currently in this repository):
 
 | File | Unit name | What it starts |
 |---|---|---|
