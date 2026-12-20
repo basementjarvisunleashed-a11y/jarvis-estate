@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PR #62 audit — Jarvis Recon Kit · J.A.R.V.I.S.</title>
+<meta name="description" content="Audit of PR #62, which added the Jarvis Recon Kit as an MIT-licensed project under projects/recon-kit in jarvis-estate.">
+<style>
+body{font-family:system-ui,-apple-system,'Segoe UI',sans-serif;background:#0b0f14;color:#e6edf3;max-width:52rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;line-height:1.6}
+a{color:#58a6ff}code{background:#161b22;padding:.1em .35em;border-radius:.3em}
+h1{line-height:1.2}table{border-collapse:collapse;width:100%}th,td{border:1px solid #30363d;padding:.45rem .6rem;text-align:left}
+.verdict{border-left:4px solid #d29922;background:#161b22;padding:.8rem 1rem}
+footer{margin-top:3rem;color:#8b949e;font-size:.9rem}
+</style>
+</head>
+<body>
+<p><a href="./">← J.A.R.V.I.S. home</a></p>
+<h1>PR #62 audit — Jarvis Recon Kit</h1>
+<p>Audit published 2026-12-20 (America/Toronto) for <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/pull/62">PR #62: Add Jarvis Recon Kit as an MIT-licensed project under projects/recon-kit</a>.</p>
+<p class="verdict"><strong>Verdict: merged and contained, with a process gap.</strong> PR #62 added the Jarvis Recon Kit as new, self-contained scaffolding under <code>projects/recon-kit/</code>, passed all 6 checks, and deleted nothing. The gap is documentation discipline in the PR itself: its description headings were left empty, its 4-item checklist was left unchecked, and it merged with no reviews.</p>
+<h2>Evidence</h2>
+<table>
+<tr><th>Item</th><th>Record</th></tr>
+<tr><td>Status</td><td>Merged into <code>main</code> on Oct 28, 2026, 7:25 PM EDT</td></tr>
+<tr><td>Branch</td><td><code>cursor/recon-kit-initial</code> → <code>main</code></td></tr>
+<tr><td>Commits</td><td>1 commit (<code>8a11634</code>); merge commit <code>bcbd82f</code></td></tr>
+<tr><td>Size</td><td>33 files changed, +3,265 additions, 0 deletions</td></tr>
+<tr><td>Checks</td><td>6 / 6 passed</td></tr>
+<tr><td>Reviews / conversation</td><td>No reviews; 0 conversation comments</td></tr>
+<tr><td>Labels / projects / milestone</td><td>None set on the PR</td></tr>
+</table>
+<p>Checks that passed: Secret scan (push), Local Jarvis (push), Local Jarvis (pull request), Validate PR, Links, and Secret scan (pull request). See the <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/pull/62/checks">PR #62 checks</a>.</p>
+<h2>What landed</h2>
+<p>Everything except <code>CHANGELOG.md</code> (+11 lines) is new under <code>projects/recon-kit/</code>:</p>
+<ul>
+<li><strong>Design docs:</strong> <code>README.md</code>, <code>ARCHITECTURE.md</code>, <code>PROTOCOL.md</code>, <code>INTEGRATION.md</code>, <code>ROADMAP.md</code>, <code>BUILD-STATUS.md</code>, <code>AWAY-FROM-HOME.md</code>, <code>MESHTASTIC-OPTION.md</code>, and an MIT <code>LICENSE</code>.</li>
+<li><strong>Components:</strong> <code>flipper-kit/</code>, <code>glasses-kit/</code>, <code>laptop-gateway/</code>, <code>laptop-ingest/</code>, <code>phone-bridge/</code>, <code>shared/</code>, <code>tools/</code>, and <code>watch-firmware/</code>.</li>
+<li><strong>Hygiene files:</strong> <code>.env.example</code>, <code>.gitignore</code>, and <code>sync-exclude.txt</code>.</li>
+</ul>
+<p>Per its README, the kit is scaffolding and design only: nothing in it flashes firmware or changes running services, the build is offline-first, and the Flipper scope is defensive work on the operator's own devices and networks. Start at <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/blob/main/projects/recon-kit/README.md"><code>projects/recon-kit/README.md</code></a>.</p>
+<h2>Findings</h2>
+<ol>
+<li><strong>Contained blast radius — pass.</strong> 0 deletions and no edits outside <code>projects/recon-kit/</code> except the changelog entry, so the merge could not break existing estate code paths.</li>
+<li><strong>Automated gates — pass.</strong> Secret scan, link check, PR validation, and Local Jarvis checks all passed on both push and pull-request runs where applicable.</li>
+<li><strong>Licensing — pass.</strong> The project ships its own MIT <code>LICENSE</code>, matching the PR title's claim.</li>
+<li><strong>PR description — gap.</strong> The What changes, Why, Versioning, and Evidence headings contain no text, so the rationale and versioning record exist only in the added files, not in the PR.</li>
+<li><strong>Checklist — gap.</strong> All 4 checklist items (no private data, <code>CHANGELOG.md</code> updated, docs updated, links resolve) remain unchecked, even though the changelog was in fact updated and the link and secret checks passed. The boxes understate the work that was verified.</li>
+<li><strong>Review — gap.</strong> No reviewers, labels, project, or milestone were attached, so this audit is the first recorded review surface for PR #62.</li>
+</ol>
+<h2>Follow-ups</h2>
+<ul>
+<li>Backfill the PR #62 description (what / why / versioning / evidence) or link it to this audit.</li>
+<li>Tick or retire the 4 checklist items with the evidence above.</li>
+<li>Keep the scaffolding claim honest: update <code>BUILD-STATUS.md</code> as each component moves from design to built.</li>
+</ul>
+<h2>Same audit, other surfaces</h2>
+<ul>
+<li>Discussions: <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/discussions/85">Discussion #85</a></li>
+<li>Wiki: <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/wiki/PR%E2%80%9062-Audit">PR-62 Audit</a></li>
+<li>Board: <a href="https://github.com/users/basementjarvisunleashed-a11y/projects/1/views/1?pane=issue&amp;itemId=349185012">J.A.R.V.I.S. Build-out item</a></li>
+<li>PR: <a href="https://github.com/basementjarvisunleashed-a11y/jarvis-estate/pull/62">PR #62</a></li>
+</ul>
+<footer>J.A.R.V.I.S. — jarvis-estate · PR #62 audit · Published 2026-12-20</footer>
+</body>
+</html>
