@@ -1,0 +1,9 @@
+# Exact fingerprints only. All three are documented test fixtures, not
+# credentials: a 16-character invented BLA license-check secret
+# (local-jarvis/overnight-runner/overnight-27b.py, "TEST ONLY ... not a
+# real credential") and dedupe test tokens
+# (local-jarvis/crackme-v9/test_crackme_v9.py). History findings cannot
+# be edited away; any new finding in these files still fails the scan.
+04fff6bb184beff8e1b6009072dec0bcf04d4a9b:local-jarvis/overnight-runner/overnight-27b.py:generic-api-key:94
+04fff6bb184beff8e1b6009072dec0bcf04d4a9b:local-jarvis/overnight-runner/overnight-27b.py:generic-api-key:98
+53b503de4d956313ab37271b1f3eeef22dd4c3ba:local-jarvis/crackme-v9/test_crackme_v9.py:generic-api-key:283
