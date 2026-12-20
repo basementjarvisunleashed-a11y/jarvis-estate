@@ -6,7 +6,7 @@ Public record. Estate version **1.2.1** ([`VERSION`](VERSION)). The operator is 
 
 ## 1.0 — the course is embedded, not separate
 
-**1.0 = the course + all open-source hardware used in the course + the bracelet, all open source.** The course is embedded in 1.0 — not a separate product, not a side pipeline. The bracelet is one device in 1.0, not the whole of 1.0. The course is OPERATOR PRIME, taught by **HGX Academy**, HgX's own academy. Modules M0–M14, Labs L1–L20, Hardware H1–H20 in hand (H21–H30 draft), Project 25, 21 checkpoints, assessment 40/25/15/20. Course website: [`course/`](course/index.html). Course index: [`course/README.md`](course/README.md). Student learnings from the open-source course — scrubbed, with consent, no personal data — feed the next version's service design.
+**1.0 = the course + all open-source hardware used in the course + the bracelet, all open source.** The course is embedded in 1.0 — not a separate product, not a side pipeline. The bracelet is one device in 1.0, not the whole of 1.0. The course is OPERATOR PRIME, taught by **HGX Academy**, HgX's own academy. Modules M0–M14, Labs L1–L50 (all locked for 1.0, 2026-11-04), Hardware H1–H30 (H21–H30 locked as lab hardware for L21–L30), Project 25, 21 checkpoints, assessment 40/25/15/20. Course website: [`course/`](course/index.html). Course index: [`course/README.md`](course/README.md). Student learnings from the open-source course — scrubbed, with consent, no personal data — feed the next version's service design.
 
 ## Runtime
 
